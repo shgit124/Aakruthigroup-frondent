@@ -1,0 +1,471 @@
+
+.about-page {
+  color: #263746;
+  background: #fff;
+}
+
+/* Common */
+.about-label {
+  display: inline-block;
+  color: #82977b;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 15px;
+}
+
+.about-section-heading {
+  margin-bottom: 45px;
+}
+
+.about-section-heading h2 {
+  color: #102a43;
+  font-size: 36px;
+  font-weight: 700;
+}
+
+/* Hero */
+.about-hero {
+  min-height: 430px;
+  display: flex;
+  align-items: center;
+  color: #fff;
+  background:
+    linear-gradient(rgba(10, 27, 42, 0.65), rgba(10, 27, 42, 0.72)),
+    url("https://aakruthi-group.vercel.app/assets/front-elevation-B7X5GD95.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.about-hero-content {
+  max-width: 760px;
+  padding: 75px 0;
+}
+
+.about-hero .about-label {
+  color: #c5d6b9;
+}
+
+.about-hero h1 {
+  font-size: 58px;
+  font-weight: 700;
+  margin-bottom: 22px;
+}
+
+.about-hero p {
+  max-width: 720px;
+  color: #f0f0f0;
+  font-size: 17px;
+  line-height: 1.9;
+}
+
+/* Vision and Ethos */
+.about-ethos {
+  padding-top: 95px;
+  padding-bottom: 95px;
+}
+
+.about-ethos-image {
+  width: 100%;
+  height: 470px;
+  object-fit: cover;
+  display: block;
+}
+
+.about-ethos h2 {
+  color: #102a43;
+  font-size: 39px;
+  line-height: 1.3;
+  font-weight: 700;
+  margin-bottom: 22px;
+}
+
+.about-ethos p {
+  color: #66717c;
+  font-size: 15px;
+  line-height: 1.9;
+  margin-bottom: 18px;
+}
+
+.about-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 28px;
+}
+
+.about-primary-btn,
+.about-secondary-btn {
+  display: inline-block;
+  padding: 13px 21px;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.about-primary-btn {
+  color: white;
+  background: #82977b;
+  border: 1px solid #82977b;
+}
+
+.about-primary-btn:hover {
+  color: white;
+  background: #102a43;
+  border-color: #102a43;
+}
+
+.about-secondary-btn {
+  color: #102a43;
+  border: 1px solid #102a43;
+}
+
+.about-secondary-btn:hover {
+  color: white;
+  background: #102a43;
+}
+
+/* Masterplan */
+.about-masterplan {
+  background: #f4f6f3;
+  padding: 75px 0;
+}
+
+.masterplan-image {
+  display: block;
+  width: 100%;
+  height: 490px;
+  object-fit: cover;
+}
+
+.masterplan-caption {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 25px 30px;
+  background: #102a43;
+  color: white;
+}
+
+.masterplan-caption span {
+  color: #c5d6b9;
+  font-size: 11px;
+  letter-spacing: 2px;
+  font-weight: 700;
+}
+
+.masterplan-caption h3 {
+  font-size: 25px;
+  font-weight: 700;
+  margin: 8px 0 0;
+}
+
+.masterplan-caption p {
+  margin: 0;
+  color: #e0e5e9;
+  font-size: 14px;
+}
+
+/* Leadership */
+.about-leadership {
+  background: #fff;
+  padding: 90px 0;
+}
+
+.leader-card {
+  height: 100%;
+  padding: 40px;
+  background: #f7f8f6;
+  border-left: 4px solid #82977b;
+  transition: 0.3s;
+}
+
+.leader-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(16, 42, 67, 0.08);
+}
+
+.leader-role {
+  color: #82977b;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.leader-card h3 {
+  color: #102a43;
+  font-size: 25px;
+  font-weight: 700;
+  margin: 18px 0;
+}
+
+.leader-card p {
+  color: #66717c;
+  font-size: 15px;
+  line-height: 1.9;
+  margin-bottom: 0;
+}
+
+/* Four Pillars */
+.about-pillars {
+  padding-top: 85px;
+  padding-bottom: 95px;
+}
+
+.pillar-card {
+  height: 100%;
+  padding: 35px;
+  border: 1px solid #e3e8e1;
+  transition: 0.3s;
+}
+
+.pillar-card:hover {
+  border-color: #82977b;
+  box-shadow: 0 10px 25px rgba(16, 42, 67, 0.07);
+  transform: translateY(-4px);
+}
+
+.pillar-number {
+  color: #82977b;
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.pillar-card h3 {
+  color: #102a43;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.4;
+  margin: 18px 0 14px;
+}
+
+.pillar-card p {
+  color: #66717c;
+  font-size: 14px;
+  line-height: 1.9;
+  margin-bottom: 0;
+}
+
+/* Projects */
+.about-projects {
+  padding: 90px 0;
+  background: #f4f6f3;
+}
+
+.project-card {
+  height: 100%;
+  min-height: 270px;
+  padding: 35px;
+  background: #fff;
+  border-bottom: 3px solid #82977b;
+  transition: 0.3s;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(16, 42, 67, 0.08);
+}
+
+.flagship-project {
+  background: #102a43;
+  color: white;
+}
+
+.project-status {
+  display: inline-block;
+  color: #82977b;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  margin-bottom: 18px;
+}
+
+.flagship-project .project-status {
+  color: #c5d6b9;
+}
+
+.project-card h3 {
+  color: #102a43;
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.flagship-project h3 {
+  color: white;
+}
+
+.project-card h6 {
+  color: #82977b;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 18px;
+}
+
+.project-card p {
+  color: #66717c;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.flagship-project p {
+  color: #e0e5e9;
+}
+
+.project-card a {
+  display: inline-block;
+  color: #82977b;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  margin-top: 8px;
+}
+
+.project-card a:hover {
+  color: #102a43;
+}
+
+.flagship-project a:hover {
+  color: white;
+}
+
+/* Partners */
+.about-partners {
+  padding-top: 90px;
+  padding-bottom: 95px;
+}
+
+.partner-card {
+  height: 100%;
+  padding: 30px;
+  background: #f7f8f6;
+  border: 1px solid #e8ece6;
+  transition: 0.3s;
+}
+
+.partner-card:hover {
+  border-color: #82977b;
+  transform: translateY(-4px);
+}
+
+.partner-card span {
+  color: #82977b;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.partner-card h4 {
+  color: #102a43;
+  font-size: 19px;
+  font-weight: 700;
+  margin: 14px 0 0;
+}
+
+/* Contact CTA */
+.about-contact {
+  padding: 80px 15px;
+  background: #102a43;
+  color: white;
+}
+
+.about-contact span {
+  color: #c5d6b9;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.about-contact h2 {
+  font-size: 38px;
+  font-weight: 700;
+  margin: 18px 0;
+}
+
+.about-contact p {
+  max-width: 650px;
+  margin: 0 auto 28px;
+  color: #dce3e8;
+  line-height: 1.8;
+}
+
+.about-contact a {
+  display: inline-block;
+  padding: 14px 27px;
+  background: #82977b;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.about-contact a:hover {
+  background: white;
+  color: #102a43;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .about-hero {
+    min-height: 350px;
+  }
+
+  .about-hero h1 {
+    font-size: 38px;
+  }
+
+  .about-hero p {
+    font-size: 15px;
+  }
+
+  .about-ethos {
+    padding-top: 55px;
+    padding-bottom: 60px;
+  }
+
+  .about-ethos-image {
+    height: 300px;
+  }
+
+  .about-ethos h2 {
+    font-size: 30px;
+  }
+
+  .masterplan-image {
+    height: 280px;
+  }
+
+  .masterplan-caption {
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 22px;
+  }
+
+  .about-leadership,
+  .about-projects {
+    padding: 60px 0;
+  }
+
+  .about-pillars,
+  .about-partners {
+    padding-top: 60px;
+    padding-bottom: 60px;
+  }
+
+  .about-section-heading h2 {
+    font-size: 29px;
+  }
+
+  .leader-card,
+  .pillar-card,
+  .project-card {
+    padding: 27px;
+  }
+
+  .about-contact h2 {
+    font-size: 29px;
+  }
+}

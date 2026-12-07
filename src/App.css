@@ -1,0 +1,179 @@
+
+/* Navbar */
+
+.navbar {
+  padding: 14px 0;
+  z-index: 1000;
+  background-color: #000 !important;
+}
+
+.navbar .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.custom-navbar {
+  background-color: #333333;
+}
+
+/* Logo */
+
+/* Navbar Logo */
+
+.navbar-logo {
+  width: 220px;
+  height: 65px;
+  object-fit: contain;
+  display: block;
+}
+
+.navbar-brand {
+  padding: 0;
+  margin: 0;
+}
+
+/* Mobile Logo */
+
+@media (max-width: 991px) {
+  .enquiry-btn {
+    display: block;
+    width: fit-content;
+    margin: 15px auto 5px auto !important;
+    text-align: center;
+  }
+}
+
+/* Menu */
+
+.navbar-collapse {
+  flex-grow: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.navbar-nav {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+  margin: 0 auto;
+}
+
+.nav-link {
+  color: white !important;
+  font-size: 14px;
+  font-weight: 500;
+  transition: 0.3s;
+  white-space: nowrap;
+}
+
+.nav-link:hover {
+  color: #82977b !important;
+}
+
+/* Enquiry Button */
+
+.enquiry-btn {
+  background-color: #82977b;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 3px;
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.enquiry-btn:hover {
+  background-color: #102a43;
+  color: white;
+}
+
+/* Mobile */
+
+@media (max-width: 991px) {
+
+  .navbar-collapse {
+    display: none;
+    width: 100%;
+  }
+
+  .navbar-collapse.show {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .navbar-nav {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    padding-top: 15px;
+    margin: 0;
+
+  }
+  .nav-link{
+    text-decoration: none;
+    color: white;
+  }
+
+  .enquiry-btn {
+    margin-top: 10px;
+  }
+
+}
+
+
+/* home section */
+/* Home Banner */
+
+.home-section {
+  width: 100%;
+  min-height: 600px;
+  background-image: url('/images/home-banner.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+}
+
+.home-overlay {
+  width: 100%;
+  min-height: 600px;
+  background: rgba(0, 0, 0, 0.35);
+  display: flex;
+  align-items: center;
+}
+
+.home-content {
+  color: white;
+  max-width: 650px;
+}
+
+.home-content h1 {
+  font-size: 48px;
+  font-weight: 700;
+}
+
+.home-content p {
+  font-size: 18px;
+  margin: 20px 0;
+}
+
+.home-btn {
+  display: inline-block;
+  background: #82977b;
+  color: white;
+  padding: 13px 28px;
+  text-decoration: none;
+  border-radius: 3px;
+}
+
+.home-btn:hover {
+  background: #102a43;
+  color: white;
+}

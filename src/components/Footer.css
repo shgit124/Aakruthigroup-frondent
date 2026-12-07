@@ -1,0 +1,184 @@
+
+/* FOOTER MAIN */
+
+.footer-section {
+  width: 100%;
+  background: #102a43;
+  color: #ffffff;
+  padding-top: 65px;
+  padding-bottom: 0;
+}
+
+/* FOOTER ROW */
+
+.footer-main {
+  padding-bottom: 45px;
+}
+
+/* COMPANY */
+
+.footer-logo {
+  display: inline-block;
+  margin-bottom: 22px;
+}
+
+.footer-logo img {
+  width: 210px;
+  height: 65px;
+  object-fit: contain;
+  background: #ffffff;
+  padding: 5px 10px;
+}
+
+.footer-company p {
+  color: #cbd5df;
+  font-size: 14px;
+  line-height: 1.9;
+  max-width: 340px;
+  margin: 0;
+}
+
+/* HEADINGS */
+
+.footer-section h4 {
+  color: #c4d4b8;
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 22px;
+  position: relative;
+}
+
+.footer-section h4::after {
+  content: '';
+  display: block;
+  width: 35px;
+  height: 2px;
+  background: #82977b;
+  margin-top: 10px;
+}
+
+/* COMPANY LINKS */
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links ul li {
+  margin-bottom: 13px;
+}
+
+.footer-links ul li a {
+  color: #cbd5df;
+  text-decoration: none;
+  font-size: 13px;
+  transition: 0.3s;
+}
+
+.footer-links ul li a:hover {
+  color: #c4d4b8;
+  padding-left: 5px;
+}
+
+/* OFFICE */
+
+.footer-office p {
+  color: #cbd5df;
+  font-size: 13px;
+  line-height: 1.9;
+  margin-bottom: 15px;
+}
+
+.footer-office span {
+  color: #c4d4b8;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* FINANCE */
+
+.footer-finance p {
+  color: #cbd5df;
+  font-size: 13px;
+  line-height: 1.8;
+  margin-bottom: 18px;
+}
+
+.footer-bank-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.footer-bank-list span {
+  display: inline-block;
+  background: rgba(255, 255, 255, 0.09);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  color: #ffffff;
+  padding: 8px 11px;
+  font-size: 12px;
+  font-weight: 600;
+  border-radius: 3px;
+  transition: 0.3s;
+}
+
+.footer-bank-list span:hover {
+  background: #82977b;
+  border-color: #82977b;
+}
+
+/* BOTTOM */
+
+.footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  padding: 22px 0;
+  text-align: center;
+}
+
+.footer-bottom p {
+  color: #b8c5d1;
+  font-size: 13px;
+  margin: 0;
+}
+
+/* TABLET */
+
+@media (max-width: 991px) {
+
+  .footer-section {
+    padding-top: 50px;
+  }
+
+  .footer-main {
+    padding-bottom: 30px;
+  }
+
+}
+
+/* MOBILE */
+
+@media (max-width: 576px) {
+
+  .footer-section {
+    padding-top: 40px;
+  }
+
+  .footer-company p {
+    max-width: 100%;
+  }
+
+  .footer-section h4 {
+    margin-bottom: 17px;
+  }
+
+  .footer-bottom {
+    padding: 18px 10px;
+  }
+
+  .footer-bottom p {
+    font-size: 12px;
+    line-height: 1.7;
+  }
+
+}

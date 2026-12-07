@@ -1,0 +1,372 @@
+
+.homeviews-page {
+  width: 100%;
+  overflow: hidden;
+}
+
+/* HERO */
+
+.homeviews-hero {
+  min-height: 450px;
+  background-image: url("https://aakruthi-group.vercel.app/assets/interior-living-By56TjDd.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.homeviews-hero-overlay {
+  min-height: 450px;
+  background: rgba(0, 0, 0, 0.58);
+  display: flex;
+  align-items: center;
+  color: white;
+}
+
+.homeviews-label {
+  display: inline-block;
+  color: #82977b;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.homeviews-hero h1 {
+  font-size: 58px;
+  font-weight: 700;
+  margin: 22px 0;
+  line-height: 1.15;
+}
+
+.homeviews-hero h1 span {
+  display: block;
+  color: #c4d4b8;
+}
+
+.homeviews-hero p {
+  max-width: 700px;
+  color: #eee;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+
+/* GALLERY */
+
+.homeviews-gallery {
+  background: #f7f8f5;
+}
+
+.homeviews-heading {
+  max-width: 750px;
+  margin: 0 auto 35px;
+}
+
+.homeviews-heading h2 {
+  color: #102a43;
+  font-size: 38px;
+  font-weight: 700;
+  margin: 15px 0;
+}
+
+.homeviews-heading p {
+  color: #777;
+  line-height: 1.8;
+}
+
+
+/* FILTER BUTTONS */
+
+.gallery-filters {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 35px;
+}
+
+.gallery-filters button {
+  background: transparent;
+  border: 1px solid #102a43;
+  color: #102a43;
+  padding: 11px 22px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.gallery-filters button:hover,
+.gallery-filters button.active {
+  background: #102a43;
+  color: white;
+}
+
+
+/* GALLERY CARD */
+
+.homeviews-card {
+  height: 100%;
+  background: white;
+  overflow: hidden;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.06);
+  transition: 0.3s;
+}
+
+.homeviews-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+.homeviews-image-wrapper {
+  height: 260px;
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+  background: #e9ece7;
+}
+
+.homeviews-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.5s;
+}
+
+.homeviews-card:hover .homeviews-image {
+  transform: scale(1.07);
+}
+
+
+/* VIEW BUTTON */
+
+.gallery-view-btn {
+  position: absolute;
+  right: 15px;
+  bottom: 15px;
+  background: #82977b;
+  border: none;
+  color: white;
+  padding: 9px 20px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.gallery-view-btn:hover {
+  background: #102a43;
+}
+
+
+/* CARD CONTENT */
+
+.homeviews-card-content {
+  padding: 22px;
+}
+
+.homeviews-category {
+  display: inline-block;
+  color: #82977b;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.homeviews-card-content h3 {
+  color: #102a43;
+  font-size: 20px;
+  font-weight: 700;
+  margin: 12px 0;
+}
+
+.homeviews-card-content p {
+  color: #777;
+  font-size: 14px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+
+/* SITE VISIT CTA */
+
+.homeviews-cta {
+  background: #102a43;
+  padding: 85px 15px;
+  color: white;
+}
+
+.homeviews-cta h2 {
+  font-size: 38px;
+  font-weight: 700;
+  margin: 18px 0;
+}
+
+.homeviews-cta p {
+  max-width: 650px;
+  margin: 0 auto 30px;
+  color: #d5dce3;
+  line-height: 1.8;
+}
+
+.homeviews-cta-btn {
+  display: inline-block;
+  background: #82977b;
+  color: white;
+  text-decoration: none;
+  padding: 14px 30px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.homeviews-cta-btn:hover {
+  background: white;
+  color: #102a43;
+}
+
+
+/* IMAGE MODAL */
+
+.homeviews-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  background: rgba(0, 0, 0, 0.94);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 35px;
+  overflow-y: auto;
+}
+
+.homeviews-modal-content {
+  max-width: 1000px;
+  width: 100%;
+  max-height: 90vh;
+  overflow-y: auto;
+  background: white;
+  border-radius: 5px;
+}
+
+.homeviews-modal-content img {
+  display: block;
+  width: 100%;
+  max-height: 70vh;
+  object-fit: contain;
+  background: #111;
+}
+
+.homeviews-modal-info {
+  padding: 20px 25px;
+}
+
+.homeviews-modal-info span {
+  color: #82977b;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.homeviews-modal-info h3 {
+  color: #102a43;
+  font-weight: 700;
+  margin: 10px 0;
+}
+
+.homeviews-modal-info p {
+  color: #777;
+  line-height: 1.7;
+  margin: 0;
+}
+
+.homeviews-modal-close {
+  position: fixed;
+  top: 15px;
+  right: 30px;
+  z-index: 10001;
+  color: white;
+  background: transparent;
+  border: none;
+  font-size: 45px;
+  cursor: pointer;
+  line-height: 1;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 991px) {
+
+  .homeviews-hero h1 {
+    font-size: 45px;
+  }
+
+  .homeviews-heading h2 {
+    font-size: 32px;
+  }
+
+}
+
+@media (max-width: 768px) {
+
+  .homeviews-hero,
+  .homeviews-hero-overlay {
+    min-height: 380px;
+  }
+
+  .homeviews-hero h1 {
+    font-size: 38px;
+  }
+
+  .homeviews-hero p {
+    font-size: 14px;
+  }
+
+  .homeviews-heading h2 {
+    font-size: 28px;
+  }
+
+  .homeviews-image-wrapper {
+    height: 240px;
+  }
+
+  .homeviews-cta {
+    padding: 60px 15px;
+  }
+
+  .homeviews-cta h2 {
+    font-size: 29px;
+  }
+
+  .homeviews-modal {
+    padding: 15px;
+  }
+
+  .homeviews-modal-close {
+    right: 15px;
+    top: 10px;
+  }
+
+}
+
+@media (max-width: 480px) {
+
+  .homeviews-hero h1 {
+    font-size: 32px;
+  }
+
+  .gallery-filters {
+    gap: 8px;
+  }
+
+  .gallery-filters button {
+    padding: 9px 13px;
+    font-size: 12px;
+  }
+
+  .homeviews-card-content h3 {
+    font-size: 18px;
+  }
+
+}

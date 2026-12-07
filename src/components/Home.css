@@ -1,0 +1,406 @@
+
+/* COMMON */
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.section-heading span,
+.contact-cta span {
+  color: #82977b;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.section-heading h2 {
+  color: #102a43;
+  font-size: 36px;
+  font-weight: 700;
+  margin: 15px 0;
+}
+
+.section-heading p {
+  color: #666;
+  max-width: 750px;
+  margin: 15px auto 0;
+  line-height: 1.8;
+}
+
+/* HERO */
+
+.hero-section {
+  width: 100%;
+  min-height: 650px;
+  background-image: url("https://aakruthi-group.vercel.app/assets/exterior-corner-day-C-Ct9L21.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.hero-overlay {
+  min-height: 650px;
+  background: rgba(0, 0, 0, 0.48);
+  display: flex;
+  align-items: center;
+}
+
+.hero-content {
+  max-width: 750px;
+  color: white;
+}
+
+.hero-tag {
+  color: #d3dfc9;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+.hero-content h1 {
+  font-size: 58px;
+  font-weight: 700;
+  margin: 25px 0;
+}
+
+.hero-content h1 span {
+  display: block;
+  color: #c4d4b8;
+}
+
+.hero-content p {
+  font-size: 17px;
+  line-height: 1.9;
+  max-width: 700px;
+  color: #eee;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+.main-btn,
+.outline-btn {
+  display: inline-block;
+  padding: 14px 25px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.main-btn {
+  background: #82977b;
+  color: white;
+}
+
+.main-btn:hover {
+  background: #102a43;
+  color: white;
+}
+
+.outline-btn {
+  border: 1px solid white;
+  color: white;
+}
+
+.outline-btn:hover {
+  background: white;
+  color: #102a43;
+}
+
+/* STATS */
+
+.stats-section {
+  padding: 45px 0;
+  background: #102a43;
+}
+
+.stat-item {
+  padding: 15px;
+  border-right: 1px solid rgba(255,255,255,0.2);
+}
+
+.stat-item:last-child {
+  border-right: none;
+}
+
+.stat-item h2 {
+  color: #c4d4b8;
+  font-size: 35px;
+  font-weight: 700;
+}
+
+.stat-item p {
+  color: white;
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.stat-item small {
+  color: #bfc9d1;
+}
+
+/* PORTFOLIO */
+
+.portfolio-section {
+  padding: 90px 0;
+  background: #f8f9f6;
+}
+
+.text-link {
+  display: inline-block;
+  color: #82977b;
+  font-weight: 600;
+  text-decoration: none;
+  margin-top: 10px;
+}
+
+.project-card {
+  height: 100%;
+  background: white;
+  box-shadow: 0 5px 25px rgba(0,0,0,0.07);
+  transition: 0.3s;
+  overflow: hidden;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+}
+
+.project-card img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+}
+
+.project-content {
+  padding: 30px;
+}
+
+.project-label {
+  color: #82977b;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.project-content h3 {
+  color: #102a43;
+  font-size: 27px;
+  font-weight: 700;
+  margin: 15px 0 8px;
+}
+
+.project-location {
+  color: #82977b;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.project-content p {
+  color: #666;
+  line-height: 1.8;
+}
+
+.project-content h6 {
+  color: #102a43;
+  margin: 20px 0;
+}
+
+.project-btn {
+  display: inline-block;
+  background: #102a43;
+  color: white;
+  padding: 11px 25px;
+  text-decoration: none;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.project-btn:hover {
+  background: #82977b;
+  color: white;
+}
+
+/* ARCHITECTURE */
+
+.architecture-section {
+  padding: 90px 0;
+  background: white;
+}
+
+.architecture-card {
+  background: #f8f9f6;
+  height: 100%;
+  overflow: hidden;
+}
+
+.architecture-card img {
+  width: 100%;
+  height: 330px;
+  object-fit: cover;
+}
+
+.architecture-content {
+  padding: 25px;
+}
+
+.architecture-content span {
+  color: #82977b;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.architecture-content h3 {
+  color: #102a43;
+  font-size: 23px;
+  font-weight: 700;
+  margin: 15px 0;
+}
+
+.architecture-content p {
+  color: #666;
+  line-height: 1.8;
+}
+
+/* ADVANTAGE */
+
+.advantage-section {
+  padding: 90px 0;
+  background: #f8f9f6;
+}
+
+.advantage-image {
+  width: 100%;
+  height: 550px;
+  object-fit: cover;
+}
+
+.advantage-item {
+  margin-bottom: 28px;
+  padding-left: 20px;
+  border-left: 3px solid #82977b;
+}
+
+.advantage-item h4 {
+  color: #102a43;
+  font-size: 19px;
+  font-weight: 700;
+}
+
+.advantage-item p {
+  color: #666;
+  line-height: 1.8;
+  margin-bottom: 0;
+}
+
+/* BANKS */
+
+.bank-section {
+  padding: 75px 0;
+  background: white;
+}
+
+.bank-section span {
+  color: #82977b;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.bank-section h2 {
+  color: #102a43;
+  font-size: 32px;
+  font-weight: 700;
+  margin: 15px 0;
+}
+
+.bank-section p {
+  color: #666;
+  margin-bottom: 30px;
+}
+
+.bank-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+}
+
+.bank-list span {
+  border: 1px solid #ddd;
+  padding: 15px 22px;
+  color: #102a43;
+  font-size: 14px;
+  letter-spacing: 0;
+  font-weight: 600;
+  background: #f8f9f6;
+}
+
+/* CONTACT CTA */
+
+.contact-cta {
+  padding: 90px 0;
+  background: #102a43;
+}
+
+.contact-cta h2 {
+  color: white;
+  font-size: 36px;
+  font-weight: 700;
+  max-width: 850px;
+  margin: 20px auto;
+}
+
+.contact-cta p {
+  color: #d5dce2;
+  max-width: 750px;
+  margin: 0 auto 30px;
+  line-height: 1.8;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+  .hero-section,
+  .hero-overlay {
+    min-height: 550px;
+  }
+
+  .hero-content h1 {
+    font-size: 38px;
+  }
+
+  .hero-content p {
+    font-size: 15px;
+  }
+
+  .section-heading h2 {
+    font-size: 27px;
+  }
+
+  .stat-item {
+    border-right: none;
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+  }
+
+  .advantage-image {
+    height: 350px;
+  }
+
+  .contact-cta h2 {
+    font-size: 27px;
+  }
+
+  .project-content {
+    padding: 22px;
+  }
+
+}
