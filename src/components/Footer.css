@@ -3,10 +3,13 @@
 
 .footer-section {
   width: 100%;
-  background: #102a43;
-  color: #ffffff;
+  background: rgba(6, 20, 38, 0.96);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+  color: #E8EAF0;
   padding-top: 65px;
   padding-bottom: 0;
+  border-top: 1px solid rgba(196, 212, 184, 0.15);
 }
 
 /* FOOTER ROW */
@@ -26,12 +29,12 @@
   width: 210px;
   height: 65px;
   object-fit: contain;
-  background: #ffffff;
+
   padding: 5px 10px;
 }
 
 .footer-company p {
-  color: #cbd5df;
+  color: #C5CFDA;
   font-size: 14px;
   line-height: 1.9;
   max-width: 340px;
@@ -41,7 +44,7 @@
 /* HEADINGS */
 
 .footer-section h4 {
-  color: #c4d4b8;
+  color: #D5C18A;
   font-size: 16px;
   font-weight: 700;
   margin-bottom: 22px;
@@ -53,7 +56,7 @@
   display: block;
   width: 35px;
   height: 2px;
-  background: #82977b;
+  background: #B59A62;
   margin-top: 10px;
 }
 
@@ -70,28 +73,28 @@
 }
 
 .footer-links ul li a {
-  color: #cbd5df;
+  color: #C5CFDA;
   text-decoration: none;
   font-size: 13px;
   transition: 0.3s;
 }
 
 .footer-links ul li a:hover {
-  color: #c4d4b8;
+  color: #D5C18A;
   padding-left: 5px;
 }
 
 /* OFFICE */
 
 .footer-office p {
-  color: #cbd5df;
+  color: #C5CFDA;
   font-size: 13px;
   line-height: 1.9;
   margin-bottom: 15px;
 }
 
 .footer-office span {
-  color: #c4d4b8;
+  color: #D5C18A;
   font-size: 13px;
   font-weight: 600;
 }
@@ -99,7 +102,7 @@
 /* FINANCE */
 
 .footer-finance p {
-  color: #cbd5df;
+  color: #C5CFDA;
   font-size: 13px;
   line-height: 1.8;
   margin-bottom: 18px;
@@ -113,9 +116,10 @@
 
 .footer-bank-list span {
   display: inline-block;
-  background: rgba(255, 255, 255, 0.09);
-  border: 1px solid rgba(255, 255, 255, 0.15);
-  color: #ffffff;
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(213, 193, 138, 0.18);
+  color: #E8EAF0;
   padding: 8px 11px;
   font-size: 12px;
   font-weight: 600;
@@ -124,20 +128,22 @@
 }
 
 .footer-bank-list span:hover {
-  background: #82977b;
-  border-color: #82977b;
+  background: #B59A62;
+  color: #061426;
+  border-color: #B59A62;
 }
 
 /* BOTTOM */
 
 .footer-bottom {
-  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  background: rgba(3, 13, 26, 0.45);
+  border-top: 1px solid rgba(213, 193, 138, 0.15);
   padding: 22px 0;
   text-align: center;
 }
 
 .footer-bottom p {
-  color: #b8c5d1;
+  color: #AEBBC9;
   font-size: 13px;
   margin: 0;
 }
@@ -145,7 +151,6 @@
 /* TABLET */
 
 @media (max-width: 991px) {
-
   .footer-section {
     padding-top: 50px;
   }
@@ -153,13 +158,11 @@
   .footer-main {
     padding-bottom: 30px;
   }
-
 }
 
 /* MOBILE */
 
 @media (max-width: 576px) {
-
   .footer-section {
     padding-top: 40px;
   }
@@ -180,5 +183,4 @@
     font-size: 12px;
     line-height: 1.7;
   }
-
 }

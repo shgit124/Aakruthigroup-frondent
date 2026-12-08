@@ -4,7 +4,7 @@
 .navbar {
   padding: 14px 0;
   z-index: 1000;
-  background-color: #000 !important;
+  background-color: rgba(0, 31, 63, 0.95) !important;
 }
 
 .navbar .container {
@@ -14,13 +14,10 @@
 }
 
 .custom-navbar {
-  background-color: #333333;
+  background-color: #071426 !important;
 }
 
 /* Logo */
-
-/* Navbar Logo */
-
 .navbar-logo {
   width: 220px;
   height: 65px;
@@ -31,6 +28,47 @@
 .navbar-brand {
   padding: 0;
   margin: 0;
+}
+
+
+/* Mobile Logo */
+@media (max-width: 991px) {
+  .enquiry-btn {
+    display: block;
+    width: fit-content;
+    margin: 15px auto 5px auto !important;
+    text-align: center;
+  }
+}
+
+/* Menu */
+.navbar-collapse {
+  flex-grow: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.navbar-nav {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+  margin: 0 auto;
+}
+
+.nav-link {
+  color: white !important;
+  font-size: 14px;
+  font-weight: 500;
+  transition: 0.3s;
+  white-space: nowrap;
+}
+
+.nav-link:hover {
+  color: #ffc107 !important;
 }
 
 /* Mobile Logo */
@@ -78,8 +116,9 @@
 /* Enquiry Button */
 
 .enquiry-btn {
-  background-color: #82977b;
-  color: white;
+background-color: #B59A62;
+
+  color: black;
   padding: 10px 20px;
   border-radius: 3px;
   font-size: 14px;
@@ -89,8 +128,10 @@
 }
 
 .enquiry-btn:hover {
-  background-color: #102a43;
-  color: white;
+  /* background-color: #102a43;
+  color: white; */
+  background-color: #B59A62;
+color: white; 
 }
 
 /* Mobile */

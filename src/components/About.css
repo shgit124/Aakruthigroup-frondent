@@ -365,20 +365,27 @@
 }
 
 /* Contact CTA */
+
+
+
 .about-contact {
   padding: 80px 15px;
-  background: #102a43;
+  background: rgba(6, 20, 38, 0.96);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
   color: white;
+  border-top: 1px solid rgba(181, 154, 98, 0.18);
 }
 
 .about-contact span {
-  color: #c5d6b9;
+  color: #B59A62;
   font-size: 12px;
   font-weight: 700;
   letter-spacing: 2px;
 }
 
 .about-contact h2 {
+  color: #D5C18A;
   font-size: 38px;
   font-weight: 700;
   margin: 18px 0;
@@ -387,25 +394,28 @@
 .about-contact p {
   max-width: 650px;
   margin: 0 auto 28px;
-  color: #dce3e8;
+  color: #C5CFDA;
   line-height: 1.8;
 }
 
 .about-contact a {
   display: inline-block;
   padding: 14px 27px;
-  background: #82977b;
-  color: white;
+  background: #B59A62;
+  color: #061426;
   font-size: 14px;
   font-weight: 600;
   text-decoration: none;
-  transition: 0.3s;
+  border: 1px solid #B59A62;
+  transition: 0.3s ease;
 }
 
 .about-contact a:hover {
-  background: white;
-  color: #102a43;
+  background: transparent;
+  color: #D5C18A;
+  border-color: #D5C18A;
 }
+
 
 /* Responsive */
 @media (max-width: 768px) {

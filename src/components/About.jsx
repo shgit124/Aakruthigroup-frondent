@@ -317,7 +317,7 @@ function About() {
       </div>
 
       {/* CONTACT CTA */}
-      <div className="about-contact" id="contact">
+      <div className="about-contact bg-[#061426]/95 backdrop-blur-xl text-cream border-t border-gold/25" id="contact">
         <div className="container text-center">
           <span>BUILD YOUR FUTURE WITH US</span>
           <h2>Partner With Aakruthi Group</h2>

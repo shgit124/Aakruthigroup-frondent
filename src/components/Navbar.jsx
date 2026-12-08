@@ -165,7 +165,7 @@ function Navbar() {
   }
 
   return (
-    <nav className="navbar navbar-expand-lg navbar-dark shadow-sm  custom-navbar">
+    <nav className="navbar navbar-expand-lg navbar-dark  shadow-sm  custom-navbar">
       <div className="container">
 
         {/* Logo */}
@@ -230,7 +230,7 @@ function Navbar() {
             to="/contactpage"
             onClick={closeMenu}
           >
-            Enquire Now
+            Enquire Now<span> →</span>
           </Link>
 
         </div>

@@ -4,9 +4,9 @@ import './Footer.css'
 
 function Footer() {
   return (
-    <footer className="footer-section">
+    <footer className="footer-section bg-[#061426]/95 backdrop-blur-xl text-cream border-t border-gold/25">
 
-      <div className="container">
+      <div className="container ">
 
         <div className="row g-4 footer-main">
 

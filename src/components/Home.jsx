@@ -10,13 +10,13 @@ function Home() {
           <div className="container">
             <div className="hero-content">
 
-              <span className="hero-tag">
+              <span className="hero-tag" style={{color:" #B59A62"}}>
                 BUILDERS & DEVELOPERS • BENGALURU
               </span>
 
-              <h1>
+              <h1 >
                 Aakruthi Group
-                <span>Enriching Humanity</span>
+                <span style={{color:" #B59A62"}}>Enriching Humanity</span>
               </h1>
 
               <p>
@@ -26,13 +26,13 @@ function Home() {
                 turn houses into thriving communities.
               </p>
 
-              <div className="hero-buttons">
-                <a href="#features" className="main-btn">
-                  Explore Features & Projects
+              <div className="hero-buttons" >
+                <a href="#features" className="main-btn" >
+                  Explore Features & Projects <span> →</span>
                 </a>
 
                 <a href="#about" className="outline-btn">
-                  About Aakruthi Group
+                  About Aakruthi Group 
                 </a>
               </div>
 
@@ -313,7 +313,7 @@ function Home() {
       </section>
 
       {/* Contact CTA */}
-      <section className="contact-cta" id="contact">
+      <section className="contact-cta bg-[#061426]/95 backdrop-blur-xl text-cream border-t border-gold/25" id="contact" >
         <div className="container text-center">
           <span>LET'S CONNECT</span>
 

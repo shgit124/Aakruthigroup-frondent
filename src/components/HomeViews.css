@@ -192,7 +192,7 @@
 /* SITE VISIT CTA */
 
 .homeviews-cta {
-  background: #102a43;
+  background: rgba(6, 20, 38, 0.96);
   padding: 85px 15px;
   color: white;
 }
@@ -212,8 +212,8 @@
 
 .homeviews-cta-btn {
   display: inline-block;
-  background: #82977b;
-  color: white;
+  background-color: #B59A62;
+  color:black;
   text-decoration: none;
   padding: 14px 30px;
   font-weight: 600;

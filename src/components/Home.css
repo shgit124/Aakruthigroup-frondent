@@ -8,7 +8,7 @@
 
 .section-heading span,
 .contact-cta span {
-  color: #82977b;
+  color:  #B59A62;
   font-size: 13px;
   font-weight: 700;
   letter-spacing: 2px;
@@ -94,8 +94,8 @@
 }
 
 .main-btn {
-  background: #82977b;
-  color: white;
+  background:  #B59A62;;
+  color: black;
 }
 
 .main-btn:hover {
@@ -343,15 +343,20 @@
   background: #f8f9f6;
 }
 
+
+
 /* CONTACT CTA */
 
 .contact-cta {
   padding: 90px 0;
-  background: #102a43;
+  background: rgba(6, 20, 38, 0.96);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+  border-top: 1px solid rgba(213, 193, 138, 0.15);
 }
 
 .contact-cta h2 {
-  color: white;
+  color: #D5C18A;
   font-size: 36px;
   font-weight: 700;
   max-width: 850px;
@@ -359,10 +364,26 @@
 }
 
 .contact-cta p {
-  color: #d5dce2;
+  color: #C5CFDA;
   max-width: 750px;
   margin: 0 auto 30px;
   line-height: 1.8;
+}
+
+/* MOBILE */
+
+@media (max-width: 576px) {
+  .contact-cta {
+    padding: 55px 15px;
+  }
+
+  .contact-cta h2 {
+    font-size: 26px;
+  }
+
+  .contact-cta p {
+    font-size: 14px;
+  }
 }
 
 /* RESPONSIVE */

@@ -223,7 +223,7 @@ function HomeView() {
 
 
       {/* SITE VISIT CTA */}
-      <section className="homeviews-cta">
+      <section className="homeviews-cta bg-[#061426]/95 backdrop-blur-xl text-cream border-t border-gold/25">
         <div className="container text-center">
 
           <span className="homeviews-label">
@@ -242,6 +242,7 @@ function HomeView() {
             target="_blank"
             rel="noreferrer"
             className="homeviews-cta-btn"
+            style={{color:""}}
           >
             Schedule Site Visit
           </a>
